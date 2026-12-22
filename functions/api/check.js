@@ -1,4 +1,4 @@
-const ALLOWED=new Set(["cfnode666.pages.dev","warpsub666.pages.dev","imgbed666.pages.dev","2fa666lite.pages.dev","nav666321.pages.dev","ghproxy666.pages.dev","cfip666.pages.dev","cfnext666.pages.dev","bark666.pages.dev","ntfy666321.pages.dev"]);
+const ALLOWED=new Set(["cfnode666.pages.dev","warpsub666.pages.dev","imgbed666.pages.dev","2fa666lite.pages.dev","nav666321.pages.dev","ghproxy666.pages.dev","cfip666.pages.dev","cfnext666.pages.dev","bark666.pages.dev","ntfy666321.pages.dev","tv666321.pages.dev"]);
 export async function onRequestGet({request}){
  const host=new URL(request.url).searchParams.get('host')||'';
  const headers={'content-type':'application/json;charset=utf-8','cache-control':'no-store'};
